@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="stylesheet" href="Abduls Tunes.css">
+  
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Abdul's Tunes Login</title>
+</head>
+<body  THREE DOT MENU -->
+<div class="menu-wrapper">
+  <div class="menu-btn" onclick="toggleMenu()">⋮</div>
+
+  <div class="dropdown-menu" id="dropdownMenu">
+    <a href="https://open.spotify.com/artist/2exebQUDoIoT0dXA8BcN1P">Home</a>
+    <a href="https://www.google.com/url?client=internal-element-cse&cx=224d89d9eee10625d&q=https://open.spotify.com/genre/0JQ5DAtOnAEpjOgUKwXyxj&sa=U&ved=2ahUKEwiF-ILv5c-SAxWE_7sIHfnAGOUQFnoECAUQAQ&usg=AOvVaw3Cyg0xTPN6WX90YuQfzGDS&fexp=73152292,73152290">Explore</a>
+    <a href="about.html">Premium</a>
+    <a href="tunes sign up.html">Sign Up</a>
+    <a href="Abduls Tunes.html">Login</a>
+  </div>
+</div>
+
+
+  
+
+  <div class="container">
+    <img src="LOGO PNG.png" alt="Abdul's Tunes Logo" class="app-logo" >
+
+
+    <h1>Welcome Back To <strong style="font-size: 24px;"><h3 style="color: #713764;" padding="200px">The <span style="color: aqua;">Home</span> <span style="color: #713764;">Of</span> <span style="color: aqua;">Vibez</span></h3></strong></h1>
+
+    <label>Email or username</label>
+    <input type="text" placeholder="Email or username" required>
+
+     <form action="https://open.spotify.com/artist/2exebQUDoIoT0dXA8BcN1P"><button class="primary-btn">Continue</button></form>
+
+    <div class="divider">or</div>
+
+    <button class="social-btn">
+  <img src="https://img.icons8.com/ios-filled/50/ffffff/phone.png" alt="Phone">
+  <span style="color: #713764;"><a href="https://support.google.com/accounts/answer/7222352?hl=en&co=GENIE.Platform%3DAndroid" style="color: #713764;">Continue with phone number</a></span>
+</button>
+
+<button class="social-btn">
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5Nf2ukuTknb38VypvmtOCN_404Bd2JAchDv844MuYbk74I_kFD8hlnzE&s" alt="Google">
+  <span style="color: #713764;"><a href="https://www.google.com/url?client=internal-element-cse&cx=224d89d9eee10625d&q=https://accounts.google.com.ng/&sa=U&ved=2ahUKEwj9pJCiyc-SAxU69LsIHUdWKaEQFnoECAMQAQ&usg=AOvVaw3Iw_pi2rp-wH5-6QqH0-9K&fexp=73152292,73152290" style="color: #713764;">Continue with Google</a></span>
+</button>
+
+<button class="social-btn">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Facebook_Logo_%282019%29.png" alt="Facebook">
+  <span style="color: #713764;"><a href="https://www.facebook.com/login.php" style="color: #713764;">Continue with Facebook</a></span>
+</button>
+
+<button class="social-btn" >
+  <img src="https://s3-alpha.figma.com/profile/8278e01f-2820-473f-bcc6-532a4a51be53" alt="Apple">
+  <span style="color: #713764;"><a href="https://www.apple.com/ng/" style="color: #713764;">Continue with Apple</a></span>
+</button>
+
+<h1 style="font-size: 14px; margin-top: 20px;">Dont have an account? <a href="tunes sign up.html" style="color: #713764;">Sign up</a></h1>
+
+<script src="Abduls Tunes.js"></script>
+
+<script>
+  function toggleMenu() {
+    const menu = document.getElementById("dropdownMenu");
+    menu.style.display = menu.style.display === "block" ? "none" : "block";
+  }
+
+  document.addEventListener("click", function (e) {
+    const menu = document.getElementById("dropdownMenu");
+    const button = document.querySelector(".menu-btn");
+
+    if (!menu.contains(e.target) && !button.contains(e.target)) {
+      menu.style.display = "none";
+    }
+  });
+</script>
+</body>
+</html>
+
+
+</body>
+</html>

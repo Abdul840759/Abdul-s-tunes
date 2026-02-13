@@ -1,0 +1,161 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: #000;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+/* MENU WRAPPER */
+.menu-wrapper {
+  position: fixed;
+  top: 20px;
+  right: 25px;
+  z-index: 2000;
+}
+
+/* THREE DOT BUTTON */
+.menu-btn {
+  font-size: 26px;
+  color: #b15cff;
+  cursor: pointer;
+  user-select: none;
+}
+
+/* DROPDOWN MENU */
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 35px;
+  right: 0;
+  background: #0d0d0d;
+  border-radius: 10px;
+  width: 160px;
+  box-shadow: 0 10px 30px rgba(177, 92, 255, 0.3);
+  padding: 10px 0;
+}
+
+/* MENU LINKS */
+.dropdown-menu a {
+  display: block;
+  padding: 10px 20px;
+  color: #ccc;
+  text-decoration: none;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.dropdown-menu a:hover {
+  background: #1a1a1a;
+  color: #b15cff;
+}
+
+
+.container {
+  width: 100%;
+  max-width: 420px;
+  text-align: center;
+  padding: 20px;
+}
+
+.app-logo {
+  width: 420px;
+  margin-bottom: 25px;
+}
+
+h1 {
+  margin-bottom: 25px;
+}
+
+label {
+  display: block;
+  text-align: left;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+input {
+  width: 100%;
+  padding: 14px;
+  border-radius: 4px;
+  border: 1px solid #333;
+  background: #121212;
+  color: white;
+  margin-bottom: 20px;
+}
+
+input:focus {
+  outline: none;
+  border-color: #863e61;
+}
+
+.primary-btn {
+  width: 100%;
+  padding: 14px;
+  border-radius: 30px;
+  border: none;
+  background: #6a3265;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.primary-btn:hover {
+  background: #1fdf64;
+}
+
+.divider {
+  margin: 15px 0;
+  color: #363030;
+}
+
+.social-btn {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 30px;
+  border: 1px solid #333;
+  background: transparent;
+  color: white;
+  cursor: pointer;
+}
+
+.social-btn:hover {
+  border-color: white;
+}
+
+.social-btn {
+  width: 100%;
+  padding: 12px;
+  border-radius: 30px;
+  background: transparent;
+  border: 1px solid #333;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.social-btn img {
+  width: 18px;
+  height: 18px;
+}
+
+/* pesudo Elements */
+h1::first-line{
+  color: #1fdf64;
+}
+}

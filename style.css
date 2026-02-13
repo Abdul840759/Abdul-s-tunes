@@ -1,0 +1,107 @@
+*{
+  margin: 0%;
+  padding: 0%;
+}
+
+body{
+  padding: 0px 20px;
+}
+nav{display: flex;
+flex-direction: row;
+justify-content: space-between;
+height: 25px;
+padding: 5px;}
+
+.logo{
+  display:flex;
+  flex-direction: row;
+  justify-content: center;
+  height: 25px;
+  padding: 5px;
+}
+.logo img{
+  width: 2px;
+  height: 5px;
+}
+.logo h1 {
+  font-size: 15px;
+}
+nav ul{
+  display: flex;
+  gap: 5px;
+}
+nav ul li{
+  list-style: none;
+  
+}
+nav ul li a{
+  text-decoration: none;
+  color: black;
+  font-size: 14px;
+}
+
+.auth{
+  display: flex;
+  gap: 10px;
+}
+
+.auth button{
+  border: 0;
+  padding: 3.5px 6px;
+  background-color: rgb(160, 42, 130);
+  border-radius: 15%;
+  font-size: ;
+}
+
+.auth .login {
+  background-color: aliceblue;
+  color: aqua;
+}
+
+.hero{
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  justify-content: space-between;
+  background-color: blueviolet;
+}
+
+
+.hero .hero-text{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  width: 50%;
+  height: 250px;
+}
+
+
+.hero .hero-text h1,p{
+  font-size: 30px;
+  color: white;
+}
+
+.gst{
+  border: 0;
+  padding: 5px 10px;
+  background-color: aliceblue;
+  color: blueviolet;
+  border-radius: 10%;
+  font-size: 15px;
+}
+
+
+
+.hero  .hero-img{
+  width: 50%;
+  background: url(url(LOGO PNG.png);
+  background-size:contain;
+}
+
+
+.auth .login :active{
+  color: azure;
+  background-color: blueviolet;
+}
